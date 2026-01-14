@@ -1,0 +1,22 @@
+@import "tailwindcss";
+*{
+    color: white;
+}
+body{
+    background: radial-gradient(
+  circle at top left,
+  #1E293B 0%,
+  #0B0F1A 45%,
+  #020617 100%
+);
+}
+#tasklist::-webkit-scrollbar,#container::-webkit-scrollbar,#block::-webkit-scrollbar{
+display: none;
+}
+.card{
+    background: linear-gradient(
+  145deg,
+  #1B233A 0%,
+  #0F1424 100%
+);
+}
